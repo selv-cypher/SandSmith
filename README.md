@@ -1,4 +1,4 @@
-# SandSmith — Agent Observability Dashboard (mini LangSmith)
+# SandSmith — Agent Observability Tool
 
 See **why** your AI agent failed, **how much** it cost, and **which tool call** went wrong — in a simple web dashboard.
 
