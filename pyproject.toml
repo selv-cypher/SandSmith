@@ -1,0 +1,12 @@
+[project]
+name = "sandsmith"
+version = "0.1.0"
+description = "Agent observability dashboard (mini LangSmith)"
+requires-python = ">=3.10"
+dependencies = ["fastapi", "uvicorn", "requests", "typer", "pydantic"]
+
+[project.scripts]
+sandsmith = "cli:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
